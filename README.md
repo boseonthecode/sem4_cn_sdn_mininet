@@ -5,13 +5,13 @@ The objective of this project is to design and implement an SDN-based firewall u
 
 ## Prerequisites and Installation
 
-To run this project, you need Mininet and the POX controller installed on a Linux environment (Ubuntu/Debian recommended).
+To run this project, you need Mininet and the POX controller installed on your desktop. (I'm using Fedora).
 
 ### 1. Install Mininet
 Open your terminal and run the following to install Mininet and its dependencies:
 ```bash
-sudo apt update
-sudo apt install mininet
+sudo dnf update
+sudo dnf install mininet
 ```
 *(Note: Tools like `xterm`, `wireshark`, and `iperf` are heavily used for network deep-dives and might need to be installed manually if they don't come bundled).*
 
